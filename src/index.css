@@ -1,0 +1,76 @@
+.main-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #5f5ff8;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-size: medium;
+    color: white;
+}
+
+.middle-container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+
+  }
+
+.left-container, .right-container{
+    color: black;
+    display: flex;
+    background-color: antiquewhite;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    width: 25%;
+    height: 70vh;
+}
+
+.discover-button{
+    background-color: #ffffff;
+    color: #5f5ff8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.discover-button:hover{
+    background-color: #e0e0e0;
+    color: #4a4ae0;
+}
+
+.ignore-button{
+    background-color: slateblue;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+    margin-left: 10px;
+}
+
+.ignore-button:hover{
+    background-color: #ffffff;
+    color: #5f5ff8;
+}
+.ignored-item{
+    background-color: #98928e;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    margin: 5px 0;
+}
+.ignored-item:hover{
+    cursor: pointer;
+    background-color: rgb(177, 162, 153);
+}
